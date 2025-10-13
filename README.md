@@ -37,6 +37,7 @@ Before running the pipeline, make sure you have:
 ## Testing / Prediction
 
   - Process the query expression file.
+    
   ``` bash
     Rscript scripts/process_query.R data/reference_expression.csv data/reference_processed.csv
   ```
