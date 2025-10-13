@@ -16,5 +16,12 @@ Before running the pipeline, make sure you have:
   ```
 ## Training Pipeline
 
+  - Process the reference expression file.
+    ```bash
+    Rscript scripts/process_reference.R data/reference_expression.csv data/reference_processed.csv
+    ```
+  - Train the model
+    ```bash
+    python scripts/run_training.py --input_file data/reference_processed.csv --test_size 0.2 --pca_components 50
+    ```
   - 
-  
