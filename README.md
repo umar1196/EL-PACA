@@ -29,7 +29,7 @@ Before running the pipeline, make sure you have:
       - Component projection
       - Neural network training with 5-fold CV
       - Saving the trained model
-   
+
     ```bash
     python scripts/run_training.py --input_file data/reference_processed.csv --test_size 0.2 --pca_components 50
     ```
@@ -47,7 +47,7 @@ Before running the pipeline, make sure you have:
     python scripts/predict_query.py --query_file data/query_processed.csv --output_file predictions.csv
   ```
 
-## Notes
+## Note
 
 - Ensure the **reference and query gene names** are consistent before processing.  
 - Always preprocess the query file using the provided R script before prediction.  
