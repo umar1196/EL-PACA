@@ -21,7 +21,12 @@ Before running the pipeline, make sure you have:
     Rscript scripts/process_reference.R data/reference_expression.csv data/reference_processed.csv
     ```
   - Train the model
+    This script performs:
+      - MDA + PCA component extraction
+      - Component projection
+      - Neural network training with 5-fold CV
+      - Saving the trained model   
     ```bash
     python scripts/run_training.py --input_file data/reference_processed.csv --test_size 0.2 --pca_components 50
     ```
-  - 
+    
